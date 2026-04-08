@@ -1,0 +1,24 @@
+Metadata-Version: 2.4
+Name: tp4cntrl
+Version: 0.1.0
+Summary: Add your description here
+Requires-Python: >=3.13
+Description-Content-Type: text/markdown
+Requires-Dist: chromadb>=1.5.6
+Requires-Dist: datasets>=4.8.4
+Requires-Dist: ipykernel>=7.2.0
+Requires-Dist: ipython>=9.12.0
+Requires-Dist: langchain>=1.2.15
+Requires-Dist: langchain-community>=0.4.1
+Requires-Dist: langchain-groq>=1.1.2
+Requires-Dist: langchain-ollama>=1.1.0
+Requires-Dist: langchain-openai>=1.1.12
+Requires-Dist: langgraph>=1.1.6
+Requires-Dist: langgraph-cli>=0.4.19
+Requires-Dist: matplotlib>=3.10.8
+Requires-Dist: pandas>=3.0.2
+Requires-Dist: python-dotenv>=1.2.2
+Requires-Dist: scikit-learn>=1.8.0
+Requires-Dist: session-info>=1.0.1
+Requires-Dist: tiktoken>=0.12.0
+Requires-Dist: tqdm>=4.67.3

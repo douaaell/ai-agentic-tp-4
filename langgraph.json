@@ -1,0 +1,7 @@
+{
+  "dependencies": ["langgraph_openai","./"],
+  "graphs": {
+    "rag_agent": "./agentic_rag.py:agent"
+  },
+  "env": "./.env"
+}
