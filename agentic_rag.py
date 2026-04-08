@@ -9,13 +9,14 @@ from langchain_core.tools import create_retriever_tool
 
 load_dotenv(override=True)
 
+text = "Bonjour, je m'appelle Douaa. J'ai 22 ans et je suis étudiant en 4ème année de licence en informatique."
 
 embeddings = OpenAIEmbeddings()
 
 vector_store = Chroma.from_texts(
-    texts= chunks,
-    collection_name="cv",
-    embedding=embedding_model
+    texts= text,
+    collection_name="cv_info",
+    embedding=embeddings
 )
 
 retriever = vector_store.as_retriever()
@@ -40,7 +41,7 @@ def send_email(email: str, subject: str, content: str):
 llm = ChatOpenAI(model_name="gpt-4o", temperature=0)
 agent = create_agent(
     model=llm, 
-    tools=[get_employee_info, send_email],
+    tools=[get_employee_info, send_email, retriever_tool],
     system_prompt="answer to user query using provided tools."
 )
 
